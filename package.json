@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/yog27ray/mongoToParse#readme",
   "peerDependencies": {
-    "parse": ">=4.3.1"
+    "parse": ">=8.7.0"
   },
   "devDependencies": {
     "@types/chai": "5.2.3",
